@@ -17,4 +17,424 @@
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.3" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-console-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-console-l1-2-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-datetime-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-debug-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-errorhandling-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-fibers-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-fibers-l1-1-1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-file-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-file-l1-2-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-file-l2-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-handle-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-heap-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-interlocked-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-kernel32-legacy-l1-1-1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-libraryloader-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-localization-l1-2-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-memory-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-namedpipe-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-processenvironment-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-processthreads-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-processthreads-l1-1-1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-profile-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-rtlsupport-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-string-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-synch-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-synch-l1-2-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-sysinfo-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-sysinfo-l1-2-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-timezone-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-core-util-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-conio-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-convert-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-environment-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-filesystem-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-heap-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-locale-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-math-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-multibyte-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-private-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-process-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-runtime-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-stdio-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-string-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-time-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\api-ms-win-crt-utility-l1-1-0.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\awt.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\dt_socket.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\extnet.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\fontmanager.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\freetype.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\instrument.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\j2gss.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\j2pcsc.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\j2pkcs11.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jaas.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jabswitch.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jaccessinspector.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jaccesswalker.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\java.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\java.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\javaaccessbridge.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\javajpeg.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\javaw.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jawt.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jdwp.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jfr.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jimage.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jli.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jrunscript.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jsound.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jsvml.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\jwebserver.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\keytool.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\kinit.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\klist.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\ktab.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\lcms.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\management.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\management_agent.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\management_ext.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\mlib_image.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\msvcp140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\net.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\nio.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\prefs.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\raffle-backend-service.jar">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\rmi.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\rmiregistry.exe">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\server\classes.jsa">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\server\classes_coh.jsa">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\server\classes_nocoops.jsa">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\server\classes_nocoops_coh.jsa">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\server\jvm.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\splashscreen.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\sspi_bridge.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\sunmscapi.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\syslookup.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\ucrtbase.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\vcruntime140.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\vcruntime140_1.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\verify.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\w2k_lsa_auth.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\windowsaccessbridge-64.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\bin\zip.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\jaxp-strict.properties.template">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\jaxp.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\logging.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\management\jmxremote.access">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\management\jmxremote.password.template">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\management\management.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\net.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\java.security">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\limited\default_local.policy">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\limited\default_US_export.policy">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\limited\exempt_local.policy">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\README.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\unlimited\default_local.policy">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\security\policy\unlimited\default_US_export.policy">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\conf\sound.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\classlist">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\fontconfig.bfc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\fontconfig.properties.src">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jawt.lib">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jfr\default.jfc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jfr\profile.jfc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jrt-fs.jar">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jvm.cfg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\jvm.lib">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\modules">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\psfont.properties.ja">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\psfontj2d.properties">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\security\blocked.certs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\security\cacerts">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\security\public_suffix_list.dat">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\tzdb.dat">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\lib\tzmappings">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\NOTICE">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\jre\OpenJDK25U-jre_x64_windows_hotspot_25.0.1_8\jdk-25.0.1+8-jre\release">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Util\Backend\raffle-backend-service.jar">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
