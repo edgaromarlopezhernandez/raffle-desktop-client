@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using Raffle.Services;
 using Raffle.Util;
 using Raffle.Windows;
 using YourNamespace.Services;
@@ -20,6 +21,7 @@ namespace raffle.Windows
             // Configure the service provider
             var serviceProvider = new ServiceCollection()
                 .AddSingleton<ApiService>()
+                .AddSingleton<BackendManager>()
                 .AddSingleton<CustomAppContext>()
                 .AddTransient<SelectRaffleView>()
                 .AddTransient<PrincipalView>()
